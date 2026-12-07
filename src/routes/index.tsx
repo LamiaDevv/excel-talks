@@ -73,10 +73,29 @@ function Index() {
             <p className="mt-1 text-sm">ملفك يبقى في متصفحك، وما يُرسل إلا جزء منه عند سؤال الذكاء الاصطناعي</p>
           </div>
         )}
+     
       </main>
+
+      <footer className="border-t border-border bg-background py-8">
+        <div className="mx-auto max-w-6xl px-6 text-center">
+          <p className="text-sm font-medium text-foreground">
+            صُنع بكل عناية بواسطة لمياء الشمري
+          </p>
+          <a
+            href="mailto:lamiaalbandar@gmail.com"
+            className="mt-2 inline-block text-sm text-muted-foreground transition-colors hover:text-primary"
+          >
+            lamiaalbandar@gmail.com
+          </a>
+          <p className="mt-3 text-xs text-muted-foreground">
+            © 2026 جميع الحقوق محفوظة
+          </p>
+        </div>
+      </footer>
     </div>
   );
 }
+
 
 function Dashboard({ rows, fileName }: { rows: Row[]; fileName: string }) {
   const a = useMemo(() => analyze(rows), [rows]);
