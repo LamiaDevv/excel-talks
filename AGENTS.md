@@ -1,0 +1,1 @@
+- AI calls live in src/lib/ai.server.ts behind a server function; spreadsheets are parsed in the browser. Why: keep the key server-side and files private.
